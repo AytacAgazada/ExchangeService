@@ -37,5 +37,5 @@ springdoc:
     path: /v3/api-docs
 
 server:
-  port: 7071
+  port: 7073
 
