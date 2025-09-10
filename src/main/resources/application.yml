@@ -39,3 +39,6 @@ springdoc:
 server:
   port: 7073
 
+exchange-service:
+  url: http://localhost:7071
+
