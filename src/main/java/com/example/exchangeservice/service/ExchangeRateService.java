@@ -29,7 +29,6 @@ public class ExchangeRateService {
 
         String currencyPair = String.format("%s/%s", requestDTO.getFromCurrency(), requestDTO.getToCurrency());
 
-        // Düzgün dəyişiklik: `fromCurrency` dəyərini parametr kimi ötürün.
         List<CurrencyRate> ratesForBase = currencyRateClient.getLatestRatesByBase(requestDTO.getFromCurrency());
         Optional<CurrencyRate> latestRate = ratesForBase.stream()
                 .filter(rate -> rate.getCurrencyPair().equals(currencyPair))
